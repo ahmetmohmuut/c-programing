@@ -1,0 +1,11 @@
+C:\Users\User\Desktop\CA244\Practice Methods\Practice Methods\obj\Debug\Practice Methods.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\CA244\Practice Methods\Practice Methods\obj\Debug\Practice_Methods.Form1.resources
+C:\Users\User\Desktop\CA244\Practice Methods\Practice Methods\obj\Debug\Practice_Methods.Properties.Resources.resources
+C:\Users\User\Desktop\CA244\Practice Methods\Practice Methods\obj\Debug\Practice Methods.csproj.GenerateResource.cache
+C:\Users\User\Desktop\CA244\Practice Methods\Practice Methods\obj\Debug\Practice Methods.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\CA244\Practice Methods\Practice Methods\bin\Debug\Practice Methods.exe.config
+C:\Users\User\Desktop\CA244\Practice Methods\Practice Methods\bin\Debug\Practice Methods.exe
+C:\Users\User\Desktop\CA244\Practice Methods\Practice Methods\bin\Debug\Practice Methods.pdb
+C:\Users\User\Desktop\CA244\Practice Methods\Practice Methods\obj\Debug\Practice Methods.exe
+C:\Users\User\Desktop\CA244\Practice Methods\Practice Methods\obj\Debug\Practice Methods.pdb
+C:\Users\User\Desktop\CA244\Practice Methods\Practice Methods\obj\Debug\Practice Methods.exe.config
